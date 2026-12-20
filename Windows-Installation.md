@@ -31,7 +31,16 @@ Your notes, highlights, bookmarks and reading plans are saved in `%APPDATA%\NAS 
 
 ## Updating
 
-Download and run the newest Setup file; it replaces the old version and keeps your data.
+From version 2.2 on, the app updates itself. When a new version is out, a yellow bar appears at the top: click **Update now** and the app downloads the update, checks it against GitHub's fingerprint, installs it and reopens. Your notes stay as they are. Click **Later** to skip that version, or use **Settings → Updates** to check now or turn automatic checks off.
+
+This works for the installed version. The single-file `.exe` and the portable zip show the same bar with a **Download** button instead.
+
+**Coming from version 2.1?** Update by hand once: download and run the newest Setup file above. It replaces the old version and keeps your data.
+
+## What's new in 2.2
+
+- **Cross-references:** the **Cross-refs** button shows related verses under each verse; tap a verse and choose **Related** for the full list. Import your own sets in **Settings → Cross-references** ([guide](https://github.com/donfriend/nas-bible-reader/blob/main/docs/cross-references.md)).
+- **Automatic updates**, as described above.
 
 ## Uninstalling
 
